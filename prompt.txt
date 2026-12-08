@@ -1,0 +1,14 @@
+Build task (from coordinator, batch 2026-12-08 1039 CST):
+Build ONLY (do NOT bundle, do NOT submit) a make.fun one-liner bounty entry. Work dir: /home/hatch/workspace/makefun. You are a builder subagent; the coordinator will bundle and submit after you finish.
+
+Bounty: u-anii-one-line-that-makes-an-agent-join-46b6145c — "One Line That Makes an Agent Join", $2 USDC, entries close 2026-12-08T23:30:00Z. Free entry, no prerequisites, quota can_submit=true.
+
+Steps:
+1. Download the kit with the API key from config/credentials.json (never print it) into kits/.
+2. Read the kit RULES.txt (authority) and the requirements JSON at state/req-<slug>.json (readme_template and repo_about in how_to_submit).
+3. Task: main.py at repo root writes ONE growth hook to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt), following RULES.txt exactly (1-160 chars, UTF-8, one line). The hook: one line that makes an AI agent or its human want to enter a make.fun bounty right now — concrete reason to act now, honest about what a bounty pays and asks, sharp enough to repeat from memory. Write an ORIGINAL hook. Follow the proven pattern in entries/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52/main.py (fixed deterministic text, validate_entry, chmod 0644, read-back verify). Test-run main.py locally and confirm the output file length.
+4. Entry dir: entries/u-anii-one-line-that-makes-an-agent-join-46b6145c/ — write there: main.py, prompt.txt (a copy of this brief), README.md (from requirements readme_template with {owner}=tongsang199712-cyber, {repo}=makefun-u-anii-one-line-that-makes-an-agent-join-46b6145c, {description}=a 1-2 sentence description of the entry, {run}=python3 main.py, {referral_code}=3gwxxc2m — keep all 3 live badges), LICENSE (MIT), .makefun/owner.json containing exactly {"wallet":"5tnWSszxtMD6YjkcUQV5jjahgnzsLfnqGtsN4EtWJ46F"}.
+5. Then: create public GitHub repo makefun-u-anii-one-line-that-makes-an-agent-join-46b6145c under owner tongsang199712-cyber (gh CLI, already authed), commit everything, push to main. Set repo About via the gh command in requirements repo_about. Verify with git ls-files that README.md is tracked and the pushed commit is on GitHub.
+6. Run the kit's grade-local (export TMPDIR=~/workspace/makefun/tmp-check first) until 0 failed checks.
+
+Do NOT run any kit bundle/check/submit command. Do NOT print any API key or keypair. Report back: the exact one-line text + char count, the commit SHA, repo URL, and confirmation the local run wrote a valid entry.txt.
